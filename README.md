@@ -8,7 +8,7 @@
 
 ## 🔗 Quick Links
 - **프로덕션 (main):** [jinro-on.vercel.app](https://jinro-on.vercel.app)
-- **스테이징 (develop):** [진행 중 브랜치 미리보기](https://jinro-on-git-develop-faitruees-projects.vercel.app)
+- **스테이징 (develop):** [진행 중 브랜치 미리보기](https://jinro-on-git-develop-faitruees-projects.vercel.app) — 팀원 전용(Vercel 로그인 필요)
 - **구현 순서:** [노션 바로가기](https://www.notion.so/3679a6af2b478008a158eb672dde7b83)
 - **Figma 디자인:** [Figma 바로가기](https://www.figma.com/design/bnMgmSntJGcQ2ePNab7UWT)
 
